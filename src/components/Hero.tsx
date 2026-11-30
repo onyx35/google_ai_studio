@@ -36,13 +36,13 @@ export const Hero: React.FC<HeroProps> = ({
             key={src}
             src={src}
             alt=""
-            className={`absolute inset-0 w-full h-full object-cover contrast-115 saturate-110 transition-opacity duration-[2000ms] ease-in-out ${
-              idx === activeBgIndex ? 'opacity-55' : 'opacity-0'
+            className={`absolute inset-0 w-full h-full object-cover contrast-115 saturate-150 brightness-105 transition-opacity duration-[2000ms] ease-in-out ${
+              idx === activeBgIndex ? 'opacity-85' : 'opacity-0'
             }`}
           />
         ))}
-        <div className="absolute inset-0 bg-gradient-to-r from-stone-50/65 via-stone-50/30 to-transparent" />
-        <div className="absolute inset-0 bg-gradient-to-b from-stone-50/20 via-transparent to-stone-50/60" />
+        <div className="absolute inset-0 bg-gradient-to-r from-stone-50/70 via-stone-50/25 to-transparent" />
+        <div className="absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-stone-50/35" />
       </div>
 
       <div className="max-w-6xl mx-auto px-4 relative z-10">
@@ -90,7 +90,7 @@ export const Hero: React.FC<HeroProps> = ({
         </div>
 
         {/* Verified Professional Registrations: Below image div component & extended across full width */}
-        <div className="pt-8 sm:pt-10 mt-8 sm:mt-10 border-t border-stone-200/90 w-full">
+        <div className="pt-8 sm:pt-10 mt-8 sm:mt-10 border-t border-transparent w-full">
           <div className="mb-4 text-center sm:text-left">
             <p className="inline-block px-2.5 py-1 rounded-md bg-white/80 text-xs font-bold uppercase tracking-wider text-stone-900">
               Verified Professional Registrations:

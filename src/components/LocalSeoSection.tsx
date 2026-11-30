@@ -22,18 +22,6 @@ export const LocalSeoSection: React.FC = () => {
         {/* Centered Location & Access Details */}
         <div className="max-w-2xl mx-auto space-y-6">
           <div className="bg-stone-50 rounded-2xl overflow-hidden border border-stone-200 shadow-2xs">
-            <div className="relative aspect-16/9 w-full overflow-hidden">
-              <img
-                src={PRACTICE_INFO.images.room1}
-                alt="Talkaid Counselling Services quiet room in Oadby"
-                className="w-full h-full object-cover"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-stone-900/60 via-transparent to-transparent pointer-events-none" />
-              <div className="absolute bottom-2 left-3 text-white text-[11px] font-medium">
-                Peaceful, confidential therapy setting in Oadby
-              </div>
-            </div>
-
             <div className="p-5 sm:p-6">
               <div className="flex items-start gap-3.5 mb-5">
                 <div className="w-10 h-10 rounded-xl bg-emerald-800 text-white flex items-center justify-center shrink-0">

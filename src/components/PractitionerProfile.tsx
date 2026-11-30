@@ -48,51 +48,10 @@ export const PractitionerProfile: React.FC = () => {
                 </div>
               ))}
             </div>
-
-            {/* Verified Accreditation Links */}
-            <div className="p-4 rounded-2xl bg-stone-50 border border-stone-200 space-y-3">
-              <div className="flex items-center gap-2">
-                <Award className="w-4 h-4 text-emerald-800" />
-                <span className="text-xs font-bold text-stone-900 uppercase tracking-wider">
-                  Accredited Professional Verification
-                </span>
-              </div>
-              <div className="grid grid-cols-1 sm:grid-cols-3 gap-2.5 text-xs">
-                <a
-                  href={PRACTICE_INFO.verificationLinks.bacp}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="p-2.5 rounded-xl bg-white border border-stone-200 hover:border-emerald-700 transition-colors flex items-center justify-between group"
-                >
-                  <span className="font-medium text-stone-800">BACP Register</span>
-                  <ExternalLink className="w-3.5 h-3.5 text-stone-400 group-hover:text-emerald-800" />
-                </a>
-
-                <a
-                  href={PRACTICE_INFO.verificationLinks.psychologyToday}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="p-2.5 rounded-xl bg-white border border-stone-200 hover:border-emerald-700 transition-colors flex items-center justify-between group"
-                >
-                  <span className="font-medium text-stone-800">Psychology Today</span>
-                  <ExternalLink className="w-3.5 h-3.5 text-stone-400 group-hover:text-emerald-800" />
-                </a>
-
-                <a
-                  href={PRACTICE_INFO.verificationLinks.counsellingDirectory}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="p-2.5 rounded-xl bg-white border border-stone-200 hover:border-emerald-700 transition-colors flex items-center justify-between group"
-                >
-                  <span className="font-medium text-stone-800">Counselling Dir</span>
-                  <ExternalLink className="w-3.5 h-3.5 text-stone-400 group-hover:text-emerald-800" />
-                </a>
-              </div>
-            </div>
           </div>
 
-          {/* Right Column: Practitioner Card aligned with Consulting Space */}
-          <div className="lg:col-span-5 space-y-6">
+          {/* Right Column: Practitioner Card */}
+          <div className="lg:col-span-5">
             <div className="bg-white rounded-3xl p-5 sm:p-6 border border-stone-200/90 shadow-sm relative">
               {/* Therapy Practice Image from Website - Complete Circle */}
               <div className="relative mb-5 aspect-square w-64 h-64 sm:w-72 sm:h-72 max-w-full mx-auto group flex items-center justify-center">
@@ -126,49 +85,93 @@ export const PractitionerProfile: React.FC = () => {
                 </a>
               </div>
             </div>
+          </div>
+        </div>
 
-            <div className="bg-stone-50 rounded-3xl p-5 border border-stone-200/90 shadow-2xs">
-              <div className="flex items-center justify-between gap-2 mb-3">
-                <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-emerald-800">
-                  <ImageIcon className="w-4 h-4" /> The Consulting Space
-                </div>
-                <span className="text-[11px] text-stone-500">19 Highcroft Ave, Oadby</span>
-              </div>
+        {/* Full-Width Verified Accreditation Links */}
+        <div className="mt-10 p-4 sm:p-5 rounded-2xl bg-stone-50 border border-stone-200 space-y-3 w-full">
+          <div className="flex items-center gap-2">
+            <Award className="w-4 h-4 text-emerald-800" />
+            <span className="text-xs font-bold text-stone-900 uppercase tracking-wider">
+              Accredited Professional Verification
+            </span>
+          </div>
+          <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs">
+            <a
+              href={PRACTICE_INFO.verificationLinks.bacp}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="p-3 rounded-xl bg-[#b4c271] hover:bg-[#a3b35a] border border-[#9eb05b]/60 transition-colors flex items-center justify-between group shadow-xs"
+            >
+              <span className="font-semibold text-stone-950">BACP Register</span>
+              <ExternalLink className="w-3.5 h-3.5 text-stone-800 group-hover:text-stone-950" />
+            </a>
 
-              {/* Main Photo Display */}
-              <div className="relative rounded-2xl overflow-hidden mb-3 border border-stone-200 aspect-4/3 group">
-                <img
-                  src={selectedPhoto}
-                  alt="Talkaid Counselling Services Therapy Room in Oadby"
-                  className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-102"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-stone-900/60 via-transparent to-transparent pointer-events-none" />
-                <div className="absolute bottom-2.5 left-3 right-3 text-white text-xs">
-                  <p className="font-medium drop-shadow-xs">Private consulting room with free on-street parking</p>
-                </div>
-              </div>
+            <a
+              href={PRACTICE_INFO.verificationLinks.psychologyToday}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="p-3 rounded-xl bg-[#b4c271] hover:bg-[#a3b35a] border border-[#9eb05b]/60 transition-colors flex items-center justify-between group shadow-xs"
+            >
+              <span className="font-semibold text-stone-950">Psychology Today</span>
+              <ExternalLink className="w-3.5 h-3.5 text-stone-800 group-hover:text-stone-950" />
+            </a>
 
-              {/* Thumbnail Strip */}
-              <div className="grid grid-cols-3 gap-2">
-                {roomPhotos.map((photo, idx) => (
-                  <button
-                    key={idx}
-                    type="button"
-                    onClick={() => setSelectedPhoto(photo.src)}
-                    className={`relative rounded-xl overflow-hidden aspect-4/3 border-2 transition-all cursor-pointer ${
-                      selectedPhoto === photo.src
-                        ? 'border-emerald-700 shadow-xs'
-                        : 'border-transparent opacity-70 hover:opacity-100'
-                    }`}
-                  >
-                    <img
-                      src={photo.src}
-                      alt={photo.title}
-                      className="w-full h-full object-cover"
-                    />
-                  </button>
-                ))}
+            <a
+              href={PRACTICE_INFO.verificationLinks.counsellingDirectory}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="p-3 rounded-xl bg-[#b4c271] hover:bg-[#a3b35a] border border-[#9eb05b]/60 transition-colors flex items-center justify-between group shadow-xs"
+            >
+              <span className="font-semibold text-stone-950">Counselling Directory</span>
+              <ExternalLink className="w-3.5 h-3.5 text-stone-800 group-hover:text-stone-950" />
+            </a>
+          </div>
+        </div>
+
+        {/* Consulting Space Card moved below Verified Accreditation Links */}
+        <div className="mt-8 max-w-xl mx-auto">
+          <div className="bg-stone-50 rounded-3xl p-5 border border-stone-200/90 shadow-2xs">
+            <div className="flex items-center justify-between gap-2 mb-3">
+              <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-emerald-800">
+                <ImageIcon className="w-4 h-4" /> The Consulting Space
               </div>
+              <span className="text-[11px] text-stone-500">19 Highcroft Ave, Oadby</span>
+            </div>
+
+            {/* Main Photo Display */}
+            <div className="relative rounded-2xl overflow-hidden mb-3 border border-stone-200 aspect-4/3 group">
+              <img
+                src={selectedPhoto}
+                alt="Talkaid Counselling Services Therapy Room in Oadby"
+                className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-102"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-stone-900/60 via-transparent to-transparent pointer-events-none" />
+              <div className="absolute bottom-2.5 left-3 right-3 text-white text-xs">
+                <p className="font-medium drop-shadow-xs">Private consulting room with free on-street parking</p>
+              </div>
+            </div>
+
+            {/* Thumbnail Strip */}
+            <div className="grid grid-cols-3 gap-2">
+              {roomPhotos.map((photo, idx) => (
+                <button
+                  key={idx}
+                  type="button"
+                  onClick={() => setSelectedPhoto(photo.src)}
+                  className={`relative rounded-xl overflow-hidden aspect-4/3 border-2 transition-all cursor-pointer ${
+                    selectedPhoto === photo.src
+                      ? 'border-emerald-700 shadow-xs'
+                      : 'border-transparent opacity-70 hover:opacity-100'
+                  }`}
+                >
+                  <img
+                    src={photo.src}
+                    alt={photo.title}
+                    className="w-full h-full object-cover"
+                  />
+                </button>
+              ))}
             </div>
           </div>
         </div>
