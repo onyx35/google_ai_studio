@@ -230,5 +230,25 @@ export const FAQS: FAQItem[] = [
     category: "practical",
     question: "Can I do sessions online instead of visiting in person in Oadby?",
     answer: "Absolutely. We offer secure video sessions (via Microsoft Teams) and telephone therapy for clients across Leicestershire and throughout the UK. Online therapy offers identical clinical effectiveness with the convenience of connecting from the comfort and privacy of your own home."
+  },
+  {
+    category: "clinical",
+    question: "How do I know I am choosing a qualified counsellor?",
+    answer: "Ensure your counsellor holds a qualification recognised by a professional body such as the BACP. A recognised qualification demonstrates that the therapist has completed a minimum of 450 hours of client work alongside the required face-to-face clinical supervision, and you can verify their credentials directly with their professional body."
+  },
+  {
+    category: "clinical",
+    question: "What does membership of a professional body (such as the BACP) mean?",
+    answer: "Being a member of a recognised professional body means the therapist agrees to meet strict standards, including regular clinical supervision, ongoing continuing professional development (CPD), and valid professional insurance. Professional bodies also carry out random audits to ensure practitioners continue to meet these criteria."
+  },
+  {
+    category: "getting-started",
+    question: "Will you tell my family what we discuss, or acknowledge me if we see each other in public?",
+    answer: "No—sessions are confidential, and we will not share anything with your family unless you ask us to (with the only rare exception being if you or someone else is at serious risk of harm, which we would aim to discuss with you first). To protect your privacy outside sessions, if we happen to pass each other in public, we will keep interactions discreet and follow your lead."
+  },
+  {
+    category: "getting-started",
+    question: "What should I do if my situation worsens or I feel at risk before a session?",
+    answer: "If you feel suicidal or are worried about harming yourself between sessions, please contact your GP immediately or dial NHS 111 and select option 2 to be assessed by a mental health professional. You can also contact The Samaritans free of charge on 116 123 (ages 16+) or Childline free of charge on 0800 1111 (under 16s)."
   }
 ];
