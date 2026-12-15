@@ -67,7 +67,7 @@ export const AuditView: React.FC<AuditViewProps> = ({ onSwitchToWebsite, onOpenB
               <div className="flex items-center gap-3">
                 <div className="bg-white p-2 rounded-xl inline-block shadow-xs">
                   <img
-                    src={`${import.meta.env.BASE_URL}images/logo.png`}
+                    src="/images/logo.png"
                     alt="Talkaid Counselling Services Logo"
                     className="h-10 w-auto object-contain"
                   />
