@@ -129,7 +129,7 @@ export const ServicesSection: React.FC<ServicesSectionProps> = ({ onSelectServic
         {/* Bottom Centered Illustration */}
         <div className="mt-10 mx-auto w-full md:w-[calc(50%-0.75rem)] rounded-2xl overflow-hidden border border-stone-200 shadow-xs bg-white">
           <img
-            src="/assets/aistudio/talkaid_website_4a22891b.JPG"
+            src={`${import.meta.env.BASE_URL}assets/aistudio/talkaid_website_4a22891b.JPG`}
             alt="Counselling conversation illustration"
             className="w-full h-auto block object-cover"
           />

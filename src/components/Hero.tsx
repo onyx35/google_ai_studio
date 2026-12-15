@@ -3,9 +3,9 @@ import { Shield, Sparkles, ArrowRight, CheckCircle2, MapPin, Video, Lock } from 
 import { PRACTICE_INFO } from '../data/counsellingData';
 
 const HERO_BACKGROUND_IMAGES = [
-  '/assets/aistudio/talkaid_website_IMG_0242_d6ae8ca8.JPG',
-  '/assets/aistudio/talkaid_website_IMG_0247_b1fc0a9e.JPG',
-  '/assets/aistudio/tlakaid_website_IMG_0240_60226688.JPG',
+  `${import.meta.env.BASE_URL}assets/aistudio/talkaid_website_IMG_0242_d6ae8ca8.JPG`,
+  `${import.meta.env.BASE_URL}assets/aistudio/talkaid_website_IMG_0247_b1fc0a9e.JPG`,
+  `${import.meta.env.BASE_URL}assets/aistudio/tlakaid_website_IMG_0240_60226688.JPG`,
 ];
 
 interface HeroProps {
