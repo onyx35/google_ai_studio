@@ -27,33 +27,35 @@ export interface FAQItem {
   category: 'getting-started' | 'practical' | 'clinical';
 }
 
+const withBase = (path: string) => `${import.meta.env.BASE_URL}${path.replace(/^\//, '')}`;
+
 export const PRACTICE_INFO = {
   name: "Talkaid Counselling Services",
   shortName: "Talkaid",
   practitionerName: "Raksha Patel",
   practitionerTitle: "Qualified Counsellor, Psychotherapist & Clinical Supervisor (MBACP)",
-  logoUrl: "/images/logo.png",
-  faviconUrl: "/images/favicon.png",
+  logoUrl: withBase("images/logo.png"),
+  faviconUrl: withBase("images/favicon.png"),
   images: {
-    logo: "/images/logo.png",
-    room1: "/images/room-1.jpeg",
-    room2: "/images/room-2.jpeg",
-    room3: "/images/room-3.jpeg",
-    banner1: "/images/banner-1.jpg",
-    banner2: "/images/banner-2.jpg",
-    teamIndex: "/images/team-index.png?v=2",
-    servicesIndex: "/images/services-index.png",
-    bacpBadge: "/images/bacp-badge.png",
-    psychologyToday: "/images/psychology-today.jpg",
-    counsellingDirectory: "/images/counselling-directory.jpg",
+    logo: withBase("images/logo.png"),
+    room1: withBase("images/room-1.jpeg"),
+    room2: withBase("images/room-2.jpeg"),
+    room3: withBase("images/room-3.jpeg"),
+    banner1: withBase("images/banner-1.jpg"),
+    banner2: withBase("images/banner-2.jpg"),
+    teamIndex: withBase("images/team-index.png?v=2"),
+    servicesIndex: withBase("images/services-index.png"),
+    bacpBadge: withBase("images/bacp-badge.png"),
+    psychologyToday: withBase("images/psychology-today.jpg"),
+    counsellingDirectory: withBase("images/counselling-directory.jpg"),
     gallery: [
-      "/images/room-1.jpeg",
-      "/images/room-2.jpeg",
-      "/images/room-3.jpeg",
-      "/images/gal-1.jpeg",
-      "/images/gal-2.jpeg",
-      "/images/gal-3.jpeg",
-      "/images/gal-4.jpeg"
+      withBase("images/room-1.jpeg"),
+      withBase("images/room-2.jpeg"),
+      withBase("images/room-3.jpeg"),
+      withBase("images/gal-1.jpeg"),
+      withBase("images/gal-2.jpeg"),
+      withBase("images/gal-3.jpeg"),
+      withBase("images/gal-4.jpeg")
     ]
   },
   verificationLinks: {

@@ -26,7 +26,7 @@ export const SpecialtiesSection: React.FC<SpecialtiesSectionProps> = ({ onOpenBo
           </h2>
           <div className="my-6 flex justify-center w-full">
             <img
-              src="/images/circle_image.png"
+              src={`${import.meta.env.BASE_URL}images/circle_image.png`}
               alt="Talkaid Counselling Services"
               className="w-72 h-72 sm:w-[400px] sm:h-[400px] md:w-[480px] md:h-[480px] max-w-full aspect-square object-contain rounded-full shadow-md border-4 border-white mx-auto"
             />
